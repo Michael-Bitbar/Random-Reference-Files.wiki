@@ -34,4 +34,4 @@ Under Headers, set a parameter for timeout and set a value in seconds. In this e
 Hit send and you should receive an XML report showing that the timeout has been changed.
 [[https://github.com/Michael-Bitbar/Postman/blob/master/5.bmp]]
 
-For more information, please refer to these docs: For more details, please refer to our Project configuration API docs: http://docs.bitbar.com/testing/api/rest-api/#tag-Project
+For more details, please refer to the Bitbar Project configuration API docs: http://docs.bitbar.com/testing/api/rest-api/#tag-Project
