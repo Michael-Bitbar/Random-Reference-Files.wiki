@@ -12,5 +12,3 @@ Bitbar, Inc.
 E-mail:  michael.ocampo@bitbar.com
 Office: (415) 769-3632
 Mobile: (925) 525-6823
---
-Bitbar Testing enables remote manual and automated testing of Android & iOS native and non-native apps across hundreds of real mobile devices in minutes. 
