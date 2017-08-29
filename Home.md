@@ -7,8 +7,13 @@ Best Regards,
 Michael
 
 Michael Ocampo
+
 Technical Account Manager
+
 Bitbar, Inc.
+
 E-mail:  michael.ocampo@bitbar.com
+
 Office: (415) 769-3632
+
 Mobile: (925) 525-6823
