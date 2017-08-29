@@ -5,15 +5,6 @@ I'm one of the Technical Account Managers at Bitbar, based in California. I deci
 Best Regards,
 
 Michael
-
 Michael Ocampo
-
-Technical Account Manager
-
-Bitbar, Inc.
-
-E-mail:  michael.ocampo@bitbar.com
-
+E-mail: michael.ocampo at bitbar.com
 Office: (415) 769-3632
-
-Mobile: (925) 525-6823
